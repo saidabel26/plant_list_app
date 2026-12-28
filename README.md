@@ -1,4 +1,4 @@
-# Plant List App 🌱
+# Plant List App
 
 Una aplicación móvil desarrollada en **Flutter** diseñada para demostrar la implementación práctica y eficiente de una base de datos local utilizando SQLite. 
 
